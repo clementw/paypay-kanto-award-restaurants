@@ -1,0 +1,1309 @@
+[
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "いしまる",
+    "verified_address": "埼玉県さいたま市大宮区桜木町2-305",
+    "paypay_store_names": [
+      "いしまる"
+    ],
+    "paypay_addresses": [
+      "さいたま市大宮区桜木町2-305日の出ビル2F"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11054495/",
+    "tabelog_award_2026": [
+      "The Tabelog Award 2026 Bronze"
+    ],
+    "hyakumeiten": [
+      "寿司 EAST 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/restaurants/bronze",
+      "https://award.tabelog.com/hyakumeiten/sushi_east/2025"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "中華そば 螢",
+    "verified_address": "埼玉県さいたま市見沼区大和田町1-1813",
+    "paypay_store_names": [
+      "螢"
+    ],
+    "paypay_addresses": [
+      "さいたま市見沼区大和田町1-1813"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110103/11000121/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ラーメン SAITAMA 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/ramen_saitama/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "久喜市",
+    "name_ja": "煮干そば とみ田",
+    "verified_address": "埼玉県久喜市西大輪3-20-10",
+    "paypay_store_names": [
+      "煮干そばとみ田"
+    ],
+    "paypay_addresses": [
+      "久喜市西大輪3-20-10"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-kuki-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1104/A110402/11000163/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ラーメン SAITAMA 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/ramen_saitama/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "厚木市",
+    "name_ja": "焼肉 わがんせ",
+    "verified_address": "神奈川県厚木市中町2-7-5 ワミレスビル 1F",
+    "paypay_store_names": [
+      "焼肉わがんせ"
+    ],
+    "paypay_addresses": [
+      "厚木市中町2-7-5ワミレスヒカリビル1F"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-atsugi-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1408/A140802/14076116/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "焼肉 EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/yakiniku_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "大和市",
+    "name_ja": "MAISON GIVRÉE",
+    "verified_address": "神奈川県大和市中央林間4-27-18",
+    "paypay_store_names": [
+      "メゾンジブレー"
+    ],
+    "paypay_addresses": [
+      "大和市中央林間4-27-18",
+      "大和市中央林間4丁目27-18"
+    ],
+    "paypay_sections": [
+      "restaurants",
+      "services"
+    ],
+    "paypay_row_count": 2,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-yamato-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1407/A140702/14067993/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "スイーツ EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/sweets_east/2026"
+    ],
+    "status_note": "Appears in both PayPay `restaurants` and `services`"
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "鎌倉市",
+    "name_ja": "ハウス オブ フレーバーズ",
+    "verified_address": "神奈川県鎌倉市鎌倉山3-2-10",
+    "paypay_store_names": [
+      "ハウス　オブ　フレーバーズ"
+    ],
+    "paypay_addresses": [
+      "鎌倉市鎌倉山3-2-10"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-kamakura-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140402/14001208/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "スイーツ EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/sweets_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "習志野市",
+    "name_ja": "ル・パティシエ ヨコヤマ 京成大久保店",
+    "verified_address": "千葉県習志野市大久保1-1-34",
+    "paypay_store_names": [
+      "ル・パティシエヨコヤマ"
+    ],
+    "paypay_addresses": [
+      "習志野市大久保1-1-34"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-narashino-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1202/A120204/12000513/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "スイーツ EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/sweets_east/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) category"
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "習志野市",
+    "name_ja": "ル・パティシエ ヨコヤマ 谷津店",
+    "verified_address": "千葉県習志野市谷津4-8-45",
+    "paypay_store_names": [
+      "ル・パティシエヨコヤマ"
+    ],
+    "paypay_addresses": [
+      "習志野市谷津4-8-45"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-narashino-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1202/A120204/12000255/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "スイーツ EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/sweets_east/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) category"
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "川越市",
+    "name_ja": "VANITOY BAGEL 蔵づくり本店",
+    "verified_address": "埼玉県川越市幸町10-3",
+    "paypay_store_names": [
+      "VANITOY BAGEL"
+    ],
+    "paypay_addresses": [
+      "川越市幸町10-3"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-kawagoe-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1103/A110303/11003096/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "横須賀市",
+    "name_ja": "zacro",
+    "verified_address": "神奈川県横須賀市ハイランド1-5-2",
+    "paypay_store_names": [
+      "パン屋ザクロ"
+    ],
+    "paypay_addresses": [
+      "横須賀市ハイランド1丁目5番2号"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-yokosuka-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1406/A140601/14012394/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "伊勢原市",
+    "name_ja": "ムール ア・ラ ムール",
+    "verified_address": "神奈川県伊勢原市板戸645-5",
+    "paypay_store_names": [
+      "ムール ア ラ ムール"
+    ],
+    "paypay_addresses": [
+      "伊勢原市板戸645-5"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-isehara-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1408/A140803/14035775/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "川越市",
+    "name_ja": "バニトイベーグル 川越店",
+    "verified_address": "埼玉県川越市南通町15-1 金口ビル 1F",
+    "paypay_store_names": [
+      "Vanitoy　bagel　川越店"
+    ],
+    "paypay_addresses": [
+      "川越市南通町15-1"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-kawagoe-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1103/A110303/11021712/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "横須賀市",
+    "name_ja": "芦名ベーカリー 芦兵衛",
+    "verified_address": "神奈川県横須賀市芦名1-31-3",
+    "paypay_store_names": [
+      "芦名ベーカリー"
+    ],
+    "paypay_addresses": [
+      "横須賀市芦名1-31-3"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-yokosuka-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1406/A140601/14052229/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) category"
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "羽生市",
+    "name_ja": "みやび亭",
+    "verified_address": "埼玉県羽生市東7-11-6",
+    "paypay_store_names": [
+      "みやび亭"
+    ],
+    "paypay_addresses": [
+      "羽生市東7-11-6"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-hanyu-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1104/A110403/11035931/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) category"
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "鎌倉市",
+    "name_ja": "KIBIYA ベーカリー 本店",
+    "verified_address": "神奈川県鎌倉市御成町5-34",
+    "paypay_store_names": [
+      "キビヤベーカリー"
+    ],
+    "paypay_addresses": [
+      "鎌倉市御成町5-34"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-kamakura-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140402/14014244/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) category"
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "プルクワ",
+    "verified_address": "神奈川県藤沢市辻堂元町4-17-11",
+    "paypay_store_names": [
+      "POURQUOI？プルクワ"
+    ],
+    "paypay_addresses": [
+      "藤沢市辻堂元町4-17-11"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140404/14004623/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "パン EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/bread_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "柏市",
+    "name_ja": "中華 大島",
+    "verified_address": "千葉県柏市中央1-6-4",
+    "paypay_store_names": [
+      "中華大島"
+    ],
+    "paypay_addresses": [
+      "柏市中央1丁目6番地4号アサノビル"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-kashiwa-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1203/A120301/12009777/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "カレー EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/curry_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "川崎市",
+    "name_ja": "コスギカレー",
+    "verified_address": "神奈川県川崎市中原区新丸子東2-897-11 ラポール新丸子102",
+    "paypay_store_names": [
+      "KOSUGI　CURRY"
+    ],
+    "paypay_addresses": [
+      "川崎市中原区新丸子東2-897-11ラポール新丸子102",
+      "川崎市中原区新丸子東2-897-11"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 2,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-kawasaki-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1405/A140504/14042207/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "カレー EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/curry_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "横須賀市",
+    "name_ja": "ナーガ・ラジャ",
+    "verified_address": "神奈川県横須賀市久里浜4-3-15 メゾンドアヤ　１０２",
+    "paypay_store_names": [
+      "ナーガ　ラジャ"
+    ],
+    "paypay_addresses": [
+      "横須賀市久里浜4-3-15"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-yokosuka-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1406/A140601/14003967/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アジア・エスニック EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/asia_ethnic_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "八千代市",
+    "name_ja": "南インド料理 葉菜",
+    "verified_address": "千葉県八千代市勝田台1-13-32 MTビル １F",
+    "paypay_store_names": [
+      "南インド料理 葉菜 〜hana〜"
+    ],
+    "paypay_addresses": [
+      "千葉県八千代市 勝田台　1-13-32 MTビル1F"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-yachiyo-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1202/A120204/12012667/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アジア・エスニック EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/asia_ethnic_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "湘南韓国料理GOKAN",
+    "verified_address": "神奈川県藤沢市片瀬海岸1-13-12",
+    "paypay_store_names": [
+      "湘南韓国料理GOKAN"
+    ],
+    "paypay_addresses": [
+      "藤沢市片瀬海岸1-13-12"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140403/14066068/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アジア・エスニック EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/asia_ethnic_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "幸手市",
+    "name_ja": "Spice Shot",
+    "verified_address": "埼玉県幸手市千塚140-2",
+    "paypay_store_names": [
+      "Spice Shot"
+    ],
+    "paypay_addresses": [
+      "幸手市千塚140-2"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-satte-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1104/A110402/11057370/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アジア・エスニック EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/asia_ethnic_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "タイ料理とチーズケーキ チャップストックガーデン",
+    "verified_address": "神奈川県藤沢市鵠沼石上1-8-11 プロヴァンスビル 1F",
+    "paypay_store_names": [
+      "CHAPSTOCK GARDEN"
+    ],
+    "paypay_addresses": [
+      "藤沢市鵠沼石上1-8-11プロヴァンスビル1F"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140404/14084702/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アジア・エスニック EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/asia_ethnic_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "chinese restaurant HAKUBI",
+    "verified_address": "埼玉県さいたま市浦和区東仲町10-1 スカイフィールド B1F",
+    "paypay_store_names": [
+      "HAKUBI　白眉"
+    ],
+    "paypay_addresses": [
+      "さいたま市浦和区東仲町10-1スカイフィールドB1"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110102/11062988/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "中国料理 EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/chinese_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "川崎市",
+    "name_ja": "ウチダ テイ",
+    "verified_address": "神奈川県川崎市中原区新丸子東2-897-31",
+    "paypay_store_names": [
+      "UCHIDATEI"
+    ],
+    "paypay_addresses": [
+      "川崎市中原区新丸子東2-897-31"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-kawasaki-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1405/A140504/14054701/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "中国料理 EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/chinese_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "中国旬菜 茶馬燕",
+    "verified_address": "神奈川県藤沢市南藤沢20-15 第一興産18号館ビル 6F",
+    "paypay_store_names": [
+      "中国旬菜 茶馬燕"
+    ],
+    "paypay_addresses": [
+      "藤沢市南藤沢20-15第一興産18号館6F"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140404/14031172/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "中国料理 EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/chinese_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "柏市",
+    "name_ja": "中華料理 おぎわら",
+    "verified_address": "千葉県柏市柏3-3-18 2F",
+    "paypay_store_names": [
+      "中華料理おぎわら"
+    ],
+    "paypay_addresses": [
+      "柏市柏3-3-18AKBLD．VII201"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-kashiwa-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1203/A120301/12049674/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "中国料理 EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/chinese_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "fu-fu shisen",
+    "verified_address": "神奈川県藤沢市鵠沼橘1-1-15 富洋ビル 1F",
+    "paypay_store_names": [
+      "fufu shisen"
+    ],
+    "paypay_addresses": [
+      "藤沢市鵠沼橘1-1-15富洋ビル1F"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140404/14073110/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "中国料理 EAST 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/chinese_east/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "大和市",
+    "name_ja": "横浜うかい亭",
+    "verified_address": "神奈川県大和市つきみ野6-5-2",
+    "paypay_store_names": [
+      "うかい"
+    ],
+    "paypay_addresses": [
+      "大和市つきみ野6-5-2"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-yamato-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1407/A140702/14000790/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ステーキ・鉄板焼き EAST 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/steak_east/2025"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "国登録文化財 二木屋",
+    "verified_address": "埼玉県さいたま市中央区大戸4-14-2",
+    "paypay_store_names": [
+      "国登録有形文化財 二木屋"
+    ],
+    "paypay_addresses": [
+      "さいたま市中央区大戸4丁目14番2号"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110102/11000020/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "日本料理 EAST 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/japanese_east/2025"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "豊鮨",
+    "verified_address": "埼玉県さいたま市大宮区桜木町1-4-3 いちまるきゅうビル 2F",
+    "paypay_store_names": [
+      "豊鮨"
+    ],
+    "paypay_addresses": [
+      "さいたま市大宮区桜木町1-4-3いちまるきゅうビル中1階"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11003484/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "寿司 EAST 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/sushi_east/2025"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "おのうどん",
+    "verified_address": "埼玉県さいたま市中央区本町東5-13-21",
+    "paypay_store_names": [
+      "おのうどん"
+    ],
+    "paypay_addresses": [
+      "さいたま市中央区本町東五丁目13番21"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11000761/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "うどん EAST 百名店 2024"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/udon_east/2024"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "ふじみ野市",
+    "name_ja": "讃岐うどん 條辺",
+    "verified_address": "埼玉県ふじみ野市上福岡1-7-9",
+    "paypay_store_names": [
+      "讃岐うどん條辺"
+    ],
+    "paypay_addresses": [
+      "ふじみ野市上福岡1-7-9ムサシヤビル1階"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-fujimino-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1103/A110302/11004258/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "うどん EAST 百名店 2024"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/udon_east/2024"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "戸田市",
+    "name_ja": "武蔵野うどん 澤村",
+    "verified_address": "埼玉県戸田市美女木北1-2-25",
+    "paypay_store_names": [
+      "武蔵野うどん 澤村"
+    ],
+    "paypay_addresses": [
+      "戸田市美女木北1-2-251-2-25"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-toda-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1102/A110202/11049204/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "うどん EAST 百名店 2024"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/udon_east/2024"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "すき焼き ちかよ",
+    "verified_address": "神奈川県藤沢市片瀬海岸2-9-4 AQA ART 江の島 1F",
+    "paypay_store_names": [
+      "ちかよ"
+    ],
+    "paypay_addresses": [
+      "藤沢市片瀬海岸2-9-4AQAART江ノ島102"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140403/14088486/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "すき焼き・しゃぶしゃぶ 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/sukiyaki_shabushabu/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "Hilo Homemade Ice Cream",
+    "verified_address": "神奈川県藤沢市鵠沼海岸5-13-30",
+    "paypay_store_names": [
+      "Hilo　Homemade　Ice　Cream"
+    ],
+    "paypay_addresses": [
+      "藤沢市鵠沼海岸5丁目13番30号"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140403/14062675/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アイス・ジェラート 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/ice_gelato/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "伊勢原市",
+    "name_ja": "石田牧場のジェラート屋 めぐり",
+    "verified_address": "神奈川県伊勢原市上谷777",
+    "paypay_store_names": [
+      "石田牧場のジェラート屋めぐり"
+    ],
+    "paypay_addresses": [
+      "伊勢原市上谷777番地"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-isehara-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1408/A140803/14040647/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アイス・ジェラート 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/ice_gelato/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "秦野市",
+    "name_ja": "アリエッタ デル ジェラート",
+    "verified_address": "神奈川県秦野市西大竹3-8",
+    "paypay_store_names": [
+      "アリエッタテ゛ルシ゛ェラート"
+    ],
+    "paypay_addresses": [
+      "秦野市西大竹3-8"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-hadano-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1408/A140804/14071561/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アイス・ジェラート 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/ice_gelato/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) category"
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "館山市",
+    "name_ja": "ピネキ",
+    "verified_address": "千葉県館山市下真倉236-3",
+    "paypay_store_names": [
+      "木村ピーナッツ"
+    ],
+    "paypay_addresses": [
+      "館山市下真倉236-3",
+      "館山市下真倉236-3有限会社木村ピーナッツ"
+    ],
+    "paypay_sections": [
+      "services"
+    ],
+    "paypay_row_count": 2,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-tateyama-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1207/A120704/12005224/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "アイス・ジェラート 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/ice_gelato/2026"
+    ],
+    "status_note": "Listed under PayPay `services` (その他) as `木村ピーナッツ` at the exact same address (`館山市下真倉236-3`); ピネキ is 木村ピーナッツ's peanut soft-serve/sweets shop"
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "我孫子市",
+    "name_ja": "うなぎ お㚙川 我孫子店",
+    "verified_address": "千葉県我孫子市本町1-1-11 青木ビル 1F",
+    "paypay_store_names": [
+      "うなぎ　お賀川　我孫子店"
+    ],
+    "paypay_addresses": [
+      "我孫子市本町1丁目1-11"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-abiko-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1203/A120304/12029065/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "うなぎ 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/unagi/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "小川町",
+    "name_ja": "玉井屋",
+    "verified_address": "埼玉県比企郡小川町大塚178-2",
+    "paypay_store_names": [
+      "玉井屋"
+    ],
+    "paypay_addresses": [
+      "比企郡小川町大塚178-2"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-ogawa-town",
+    "tabelog_url": "https://tabelog.com/saitama/A1105/A110605/11012295/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "食堂 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/shokudo/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "銚子市",
+    "name_ja": "久六",
+    "verified_address": "千葉県銚子市新生町1-36-49",
+    "paypay_store_names": [
+      "久六"
+    ],
+    "paypay_addresses": [
+      "銚子市新生町1-36-49"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-choshi-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1205/A120501/12000082/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "食堂 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/shokudo/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "神奈川県",
+    "municipality": "藤沢市",
+    "name_ja": "エラルテ",
+    "verified_address": "神奈川県藤沢市南藤沢9-2 山下ビル 1F",
+    "paypay_store_names": [
+      "elarteエラルテ"
+    ],
+    "paypay_addresses": [
+      "藤沢市南藤沢9-2山下ビル105"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=kanagawa-fujisawa-city",
+    "tabelog_url": "https://tabelog.com/kanagawa/A1404/A140404/14051146/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "スペイン料理 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/spanish/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "柏市",
+    "name_ja": "66",
+    "verified_address": "千葉県柏市中央町4-25",
+    "paypay_store_names": [
+      "ダブルシックス"
+    ],
+    "paypay_addresses": [
+      "柏市中央町4-25中央マンション104号"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-kashiwa-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1203/A120301/12004138/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ハンバーガー 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/hamburger/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "川越市",
+    "name_ja": "BurgerCafe honohono",
+    "verified_address": "埼玉県川越市元町1-8-25",
+    "paypay_store_names": [
+      "BurgerCafe honohono"
+    ],
+    "paypay_addresses": [
+      "川越市元町1丁目8番地25"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-kawagoe-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1103/A110303/11037142/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ハンバーガー 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/hamburger/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "バーガーズカフェビーチ ストーリー",
+    "verified_address": "埼玉県さいたま市大宮区大門町2-108",
+    "paypay_store_names": [
+      "Burger’s cafe Beach Story"
+    ],
+    "paypay_addresses": [
+      "さいたま市大宮区大門町2丁目108番地"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11024178/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ハンバーガー 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/hamburger/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "習志野市",
+    "name_ja": "マンドリン ハンバーガーキッチン",
+    "verified_address": "千葉県習志野市大久保3-13-12",
+    "paypay_store_names": [
+      "MANDOLIN Hamburger Kitchen"
+    ],
+    "paypay_addresses": [
+      "習志野市大久保3-13-12宍倉ビル101"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-narashino-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1202/A120204/12050553/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ハンバーガー 百名店 2026"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/hamburger/2026"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "さいたま市",
+    "name_ja": "日々酒々",
+    "verified_address": "埼玉県さいたま市大宮区宮町4-103-2",
+    "paypay_store_names": [
+      "立呑み　日々酒々"
+    ],
+    "paypay_addresses": [
+      "さいたま市大宮区宮町4-103-2田中店舗1階"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-saitama-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11063380/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "立ち飲み 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/tachinomi/2025"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "埼玉県",
+    "municipality": "戸田市",
+    "name_ja": "ピッツェリア　オオサキ 本店",
+    "verified_address": "埼玉県戸田市下戸田2-24-23",
+    "paypay_store_names": [
+      "ピッツェリアオオサキ"
+    ],
+    "paypay_addresses": [
+      "戸田市下戸田2-24-23"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=saitama-toda-city",
+    "tabelog_url": "https://tabelog.com/saitama/A1102/A110202/11018647/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ピザ 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/pizza/2025"
+    ],
+    "status_note": ""
+  },
+  {
+    "prefecture": "千葉県",
+    "municipality": "君津市",
+    "name_ja": "村のピザ屋 カンパーニャ",
+    "verified_address": "千葉県君津市大戸見296",
+    "paypay_store_names": [
+      "村のピザ屋カンパーニャ"
+    ],
+    "paypay_addresses": [
+      "君津市大戸見296"
+    ],
+    "paypay_sections": [
+      "restaurants"
+    ],
+    "paypay_row_count": 1,
+    "paypay_page_url": "https://paypay.ne.jp/guide/gift-vouchers-local/?local-name=chiba-kimitsu-city",
+    "tabelog_url": "https://tabelog.com/chiba/A1206/A120603/12001153/",
+    "tabelog_award_2026": [],
+    "hyakumeiten": [
+      "ピザ 百名店 2025"
+    ],
+    "source_links": [
+      "https://award.tabelog.com/hyakumeiten/pizza/2025"
+    ],
+    "status_note": ""
+  }
+]
